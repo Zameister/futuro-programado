@@ -1,0 +1,390 @@
+/* ==========================================================================
+   Estilos exclusivos da home page
+   ========================================================================== */
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: var(--space-6);
+  overflow: hidden;
+}
+
+.hero-orbs {
+  position: absolute;
+  inset: -10%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-orbs span {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+  animation: float-orb 18s ease-in-out infinite;
+}
+
+.hero-orbs span:nth-child(1) {
+  width: 380px;
+  height: 380px;
+  background: var(--color-game);
+  top: 8%;
+  left: 6%;
+}
+
+.hero-orbs span:nth-child(2) {
+  width: 420px;
+  height: 420px;
+  background: var(--color-garden);
+  bottom: 4%;
+  left: 38%;
+  animation-delay: -6s;
+}
+
+.hero-orbs span:nth-child(3) {
+  width: 360px;
+  height: 360px;
+  background: var(--color-code);
+  top: 18%;
+  right: 4%;
+  animation-delay: -12s;
+}
+
+@keyframes float-orb {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(4%, 6%) scale(1.08); }
+  66% { transform: translate(-5%, -3%) scale(0.95); }
+}
+
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.5;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.hero-eyebrow {
+  margin-bottom: var(--space-3);
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  color: var(--color-text);
+}
+
+.hero-rotator-line {
+  display: block;
+  margin-top: 0.3em;
+}
+
+.rotator {
+  position: relative;
+  display: inline-block;
+  min-width: 1ch;
+}
+
+.rotator-word {
+  display: inline-block;
+  transition: opacity 0.4s var(--ease-out), transform 0.4s var(--ease-out), color 0.4s var(--ease-out);
+}
+
+.rotator-word.is-leaving {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.hero-lead {
+  margin-top: var(--space-3);
+  max-width: 56ch;
+  font-size: 1.15rem;
+  color: var(--color-text-muted);
+}
+
+.hero-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.hero-meta {
+  margin-top: var(--space-5);
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-faint);
+}
+
+.hero-meta strong {
+  color: var(--color-text);
+  font-size: 1.4rem;
+  font-family: var(--font-display);
+  display: block;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-faint);
+}
+
+.scroll-cue span {
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(var(--color-text-faint), transparent);
+  animation: scroll-cue-move 2s ease-in-out infinite;
+}
+
+@keyframes scroll-cue-move {
+  0%, 100% { transform: scaleY(1); opacity: 0.4; }
+  50% { transform: scaleY(0.6); opacity: 1; }
+}
+
+/* ---------- Seções gerais ---------- */
+.section {
+  padding: var(--space-6) 0;
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--space-5);
+}
+
+.section-head h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-top: var(--space-2);
+}
+
+.section-head p {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}
+
+/* ---------- Cards das três frentes ---------- */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.pillar-card {
+  position: relative;
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, var(--color-surface), var(--color-surface-alt));
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+  overflow: hidden;
+}
+
+.pillar-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--pillar-color-soft);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.pillar-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--pillar-color);
+}
+
+.pillar-card:hover::before {
+  opacity: 1;
+}
+
+.pillar-card--game { --pillar-color: var(--color-game); --pillar-color-soft: var(--color-game-soft); }
+.pillar-card--garden { --pillar-color: var(--color-garden); --pillar-color-soft: var(--color-garden-soft); }
+.pillar-card--code { --pillar-color: var(--color-code); --pillar-color-soft: var(--color-code-soft); }
+
+.pillar-card:hover {
+  box-shadow: 0 25px 60px -25px var(--pillar-color);
+}
+
+.pillar-icon {
+  position: relative;
+  z-index: 1;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--pillar-color-soft);
+  color: var(--pillar-color);
+  margin-bottom: var(--space-3);
+}
+
+.pillar-card h3 {
+  position: relative;
+  z-index: 1;
+  font-size: 1.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.pillar-card p {
+  position: relative;
+  z-index: 1;
+  color: var(--color-text-muted);
+  font-size: 0.98rem;
+  margin-bottom: var(--space-3);
+}
+
+.pillar-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--pillar-color);
+}
+
+.pillar-link svg {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-base);
+}
+
+.pillar-card:hover .pillar-link svg {
+  transform: translateX(4px);
+}
+
+/* ---------- Faixa de estatísticas ---------- */
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stat-item span {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Teaser sobre o projeto ---------- */
+.about-teaser {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(135deg, var(--color-surface), var(--color-bg-soft));
+  position: relative;
+  overflow: hidden;
+}
+
+.about-teaser::after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  opacity: 0.12;
+  filter: blur(70px);
+  right: -80px;
+  top: -80px;
+}
+
+.about-teaser h2 {
+  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+  margin-bottom: var(--space-2);
+}
+
+.about-teaser p {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+}
+
+.about-code-block {
+  position: relative;
+  z-index: 1;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+.about-code-block .tok-key { color: var(--color-code); }
+.about-code-block .tok-str { color: var(--color-garden); }
+.about-code-block .tok-com { color: var(--color-text-faint); }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 960px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-teaser {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-meta {
+    gap: var(--space-3);
+  }
+}

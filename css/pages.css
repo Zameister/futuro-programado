@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Estilos reutilizados pelas páginas internas (gamificação, horta irrigada,
+   ensino de programação, sobre) enquanto o conteúdo definitivo não entra.
+   ========================================================================== */
+
+.page-hero {
+  position: relative;
+  padding: calc(var(--space-6) + var(--space-3)) 0 var(--space-6);
+  overflow: hidden;
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 60% at 20% 0%, var(--page-color-soft), transparent 70%);
+  pointer-events: none;
+}
+
+.page-hero .container {
+  position: relative;
+}
+
+.page-hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  max-width: 20ch;
+  margin-top: var(--space-2);
+}
+
+.page-hero .eyebrow::before {
+  background: var(--page-color);
+}
+
+.page-hero-lead {
+  margin-top: var(--space-3);
+  max-width: 60ch;
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+.page-placeholder-note {
+  margin-top: var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.1rem;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.page-placeholder-note::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--page-color);
+  flex-shrink: 0;
+}
+
+.page-body {
+  padding-bottom: var(--space-6);
+}
+
+.page-body p {
+  max-width: 65ch;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+}
+
+.page-hero--game { --page-color: var(--color-game); --page-color-soft: var(--color-game-soft); }
+.page-hero--garden { --page-color: var(--color-garden); --page-color-soft: var(--color-garden-soft); }
+.page-hero--code { --page-color: var(--color-code); --page-color-soft: var(--color-code-soft); }
+.page-hero--about { --page-color: var(--color-water); --page-color-soft: var(--color-water-soft); }

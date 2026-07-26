@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Design tokens do site Futuro Programado
+   Cores, tipografia, espaçamento e outros valores reutilizados em todas
+   as páginas. Alterações aqui refletem no site inteiro.
+   ========================================================================== */
+
+:root {
+  /* Cores base (tema escuro) */
+  --color-bg: #05080d;
+  --color-bg-soft: #0a0f17;
+  --color-surface: #101826;
+  --color-surface-alt: #141d2e;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --color-text: #eef2f7;
+  --color-text-muted: #98a4b3;
+  --color-text-faint: #5c6878;
+
+  /* Cor de cada frente do projeto */
+  --color-game: #b969ff;      /* gamificação */
+  --color-game-soft: rgba(185, 105, 255, 0.14);
+  --color-garden: #34d399;    /* horta irrigada */
+  --color-garden-soft: rgba(52, 211, 153, 0.14);
+  --color-water: #22d3ee;     /* irrigação / água, complementa a horta */
+  --color-water-soft: rgba(34, 211, 238, 0.14);
+  --color-code: #4da6ff;      /* ensino de programação */
+  --color-code-soft: rgba(77, 166, 255, 0.14);
+
+  /* Gradiente de marca, combina as três frentes */
+  --gradient-brand: linear-gradient(120deg, var(--color-game) 0%, var(--color-water) 50%, var(--color-code) 100%);
+
+  /* Tipografia */
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
+
+  /* Escala de espaçamento */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+  --space-7: 9rem;
+
+  /* Layout */
+  --container-max: 1180px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 30px;
+  --radius-pill: 999px;
+
+  /* Efeitos */
+  --shadow-soft: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  --shadow-glow-game: 0 0 45px -10px rgba(185, 105, 255, 0.55);
+  --shadow-glow-garden: 0 0 45px -10px rgba(52, 211, 153, 0.55);
+  --shadow-glow-code: 0 0 45px -10px rgba(77, 166, 255, 0.55);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: 0.35s var(--ease-out);
+}
