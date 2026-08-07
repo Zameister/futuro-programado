@@ -4,16 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gamificação — Futuro Programado</title>
-  <meta name="description" content="Mecânicas de jogo aplicadas à sala de aula para engajar estudantes e tornar o aprendizado mais divertido e memorável." />
+  <meta name="description" content="Sistema no estilo de videogame aplicado em sala de aula: turmas em equipes respondem perguntas em slides, com pontuação e premiações." />
   <link rel="icon" href="shared/img/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="shared/css/variables.css" />
   <link rel="stylesheet" href="shared/css/base.css" />
   <link rel="stylesheet" href="shared/css/header-footer.css" />
+  <link rel="stylesheet" href="shared/css/components.css" />
   <link rel="stylesheet" href="css/pages.css" />
 </head>
 <body>
@@ -22,24 +23,88 @@
   <div data-include-header></div>
 
   <main id="conteudo">
-    <section class="page-hero page-hero--game">
+    <section class="page-hero surface-dark">
       <div class="container">
         <p class="eyebrow">frente 01</p>
         <h1>Gamificação</h1>
         <p class="page-hero-lead">
-          Mecânicas de jogo aplicadas à sala de aula para engajar estudantes e tornar o
-          aprendizado mais divertido e memorável.
+          Um sistema no estilo de videogame trazido para a sala de aula: as turmas se
+          dividem em equipes e disputam respondendo a perguntas exibidas em slides. A
+          proposta é democratizar a gamificação nas escolas, levando tecnologia a todos
+          por meio de uma aprendizagem lúdica.
         </p>
-        <span class="page-placeholder-note">conteúdo definitivo em construção</span>
+
+        <div class="pill-row page-hero-pills">
+          <span class="pill"><span class="pill-dot"></span>Equipes</span>
+          <span class="pill"><span class="pill-dot"></span>Perguntas em slides</span>
+          <span class="pill"><span class="pill-dot"></span>Pontuação e premiações</span>
+        </div>
       </div>
     </section>
 
-    <section class="page-body">
+    <section class="section">
       <div class="container">
-        <p>
-          Este é um texto placeholder. O conteúdo real sobre a metodologia, atividades e
-          resultados da frente de Gamificação será adicionado aqui em breve.
-        </p>
+        <figure class="opener-photo" data-reveal>
+          <img src="img/gamificacao/quiz-vamos-comecar.jpg" alt="Tela de quiz com pergunta e botões coloridos de resposta em uma aula de gamificação" loading="lazy" />
+          <figcaption>Slide de pergunta exibido durante uma rodada</figcaption>
+        </figure>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">01</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row" data-reveal>
+          <div class="content-row-text">
+            <h3>Equipes em disputa</h3>
+            <p>A turma é dividida em equipes, que disputam ao longo da atividade.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/gamificacao/equipe-apresentando-objetivos.jpg" alt="Equipe de monitores apresentando a atividade para a turma" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">02</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row content-row--reverse" data-reveal>
+          <div class="content-row-text">
+            <h3>Perguntas nos slides</h3>
+            <p>As questões sobre a matéria aparecem nos slides, e cada equipe responde apertando botões.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/gamificacao/quiz-projetado-sala.jpg" alt="Pergunta de múltipla escolha projetada na sala de aula" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">03</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row" data-reveal>
+          <div class="content-row-text">
+            <h3>Pontuação e premiações</h3>
+            <p>O sistema soma pontos a cada resposta e prevê premiações — tudo pensado para trazer a experiência de jogo para o aprendizado.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/gamificacao/controles-de-resposta.jpg" alt="Controles físicos com botões coloridos usados para responder às perguntas" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section surface-dark">
+      <div class="container">
+        <div class="closing-note">
+          <p>Gamificação é uma das três frentes do Futuro Programado.</p>
+          <div class="page-nav-links">
+            <a href="ensino-programacao.html">Ensino de Programação →</a>
+            <a href="sobre.html">Sobre o projeto →</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>

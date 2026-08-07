@@ -15,8 +15,8 @@ html {
 }
 
 body {
-  background: var(--color-bg);
-  color: var(--color-text);
+  background: var(--surface-bg);
+  color: var(--surface-text);
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.6;
@@ -53,18 +53,17 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  line-height: 1.15;
+  line-height: 1.2;
   font-weight: 600;
-  letter-spacing: -0.01em;
 }
 
 ::selection {
-  background: var(--color-game);
-  color: #0a0a0f;
+  background: var(--color-ink);
+  color: var(--color-paper);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-water);
+  outline: 2px solid var(--surface-accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -93,7 +92,7 @@ h4 {
   top: -100px;
   left: var(--space-2);
   z-index: 1000;
-  background: var(--color-surface);
+  background: var(--color-bg);
   color: var(--color-text);
   padding: var(--space-1) var(--space-2);
   border-radius: var(--radius-sm);
@@ -105,17 +104,17 @@ h4 {
   top: var(--space-2);
 }
 
-/* Botões reutilizáveis */
+/* Botões reutilizáveis: invertem conforme a superfície (clara ou escura) */
 .btn {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.85rem 1.6rem;
-  border-radius: var(--radius-pill);
-  font-family: var(--font-display);
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.95rem;
-  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+  font-size: 0.92rem;
+  transition: transform var(--transition-base), border-color var(--transition-base), opacity var(--transition-base);
   white-space: nowrap;
 }
 
@@ -124,43 +123,43 @@ h4 {
 }
 
 .btn-primary {
-  background: var(--gradient-brand);
-  color: #05080d;
+  background: var(--surface-text);
+  color: var(--surface-bg);
 }
 
 .btn-primary:hover {
-  box-shadow: 0 12px 40px -10px rgba(77, 166, 255, 0.45);
+  opacity: 0.85;
 }
 
 .btn-ghost {
-  border: 1px solid var(--color-border-strong);
-  color: var(--color-text);
-  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--surface-border);
+  color: var(--surface-text);
+  background: transparent;
 }
 
 .btn-ghost:hover {
-  border-color: var(--color-water);
-  background: var(--color-water-soft);
+  border-color: var(--surface-accent);
+  color: var(--surface-accent);
 }
 
-/* Rótulo/etiqueta estilo "tag de código" usado em várias seções */
+/* Rótulo/etiqueta usado no topo das seções */
 .eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  color: var(--color-text-muted);
-  text-transform: lowercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--surface-text-muted);
+  text-transform: uppercase;
 }
 
 .eyebrow::before {
   content: "";
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
-  background: var(--gradient-brand);
+  background: var(--surface-accent);
 }
 
 /* Utilitário de revelação ao rolar a página */

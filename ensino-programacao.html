@@ -4,16 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ensino de Programação — Futuro Programado</title>
-  <meta name="description" content="Introdução ao pensamento computacional nas escolas públicas, com lógica de programação acessível para todas as idades." />
+  <meta name="description" content="Um tabuleiro físico com peças que funcionam como comandos guia uma Turtle, robótica ou virtual, para ensinar a lógica da programação." />
   <link rel="icon" href="shared/img/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="shared/css/variables.css" />
   <link rel="stylesheet" href="shared/css/base.css" />
   <link rel="stylesheet" href="shared/css/header-footer.css" />
+  <link rel="stylesheet" href="shared/css/components.css" />
   <link rel="stylesheet" href="css/pages.css" />
 </head>
 <body>
@@ -22,24 +23,71 @@
   <div data-include-header></div>
 
   <main id="conteudo">
-    <section class="page-hero page-hero--code">
+    <section class="page-hero surface-dark">
       <div class="container">
-        <p class="eyebrow">frente 03</p>
+        <p class="eyebrow">frente 02</p>
         <h1>Ensino de Programação</h1>
         <p class="page-hero-lead">
-          Introdução ao pensamento computacional nas escolas públicas, com lógica de
-          programação acessível para todas as idades.
+          Uma forma de ensinar a lógica por trás da programação básica usando um tabuleiro
+          físico com peças — cada uma com um significado específico para o "compilador".
         </p>
-        <span class="page-placeholder-note">conteúdo definitivo em construção</span>
+
+        <div class="pill-row page-hero-pills">
+          <span class="pill"><span class="pill-dot"></span>Tabuleiro físico</span>
+          <span class="pill"><span class="pill-dot"></span>Peças-comando</span>
+          <span class="pill"><span class="pill-dot"></span>Turtle robótica ou virtual</span>
+        </div>
       </div>
     </section>
 
-    <section class="page-body">
+    <section class="section">
       <div class="container">
-        <p>
-          Este é um texto placeholder. O conteúdo real sobre a metodologia de ensino,
-          ferramentas utilizadas e turmas atendidas será adicionado aqui em breve.
-        </p>
+        <figure class="opener-photo" data-reveal>
+          <img src="img/ensino-programacao/apresentacao-blocos.jpg" alt="Monitores apresentando o significado dos blocos de comando para a turma" loading="lazy" />
+          <figcaption>Apresentação dos blocos de comando em sala</figcaption>
+        </figure>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">01</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row" data-reveal>
+          <div class="content-row-text">
+            <h3>O tabuleiro de peças</h3>
+            <p>O tabuleiro é montado com peças físicas, e cada uma tem um significado específico para o "compilador".</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/ensino-programacao/tabuleiro-vista-superior.jpg" alt="Vista superior do tabuleiro de madeira com as peças de comando" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">02</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row content-row--reverse" data-reveal>
+          <div class="content-row-text">
+            <h3>Uma sequência, um comando</h3>
+            <p>A sequência de peças montada pelos alunos define os comandos que serão executados, guiando a Turtle até o destino do desafio.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/ensino-programacao/montagem-sequencia.jpg" alt="Alunos montando a sequência de peças no tabuleiro" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section surface-dark">
+      <div class="container">
+        <div class="closing-note">
+          <p>Ensino de Programação é uma das três frentes do Futuro Programado.</p>
+          <div class="page-nav-links">
+            <a href="horta-irrigada.html">Horta Irrigada →</a>
+            <a href="sobre.html">Sobre o projeto →</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>

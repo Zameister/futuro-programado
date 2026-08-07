@@ -1,0 +1,238 @@
+/* ==========================================================================
+   Componentes reutilizados nas páginas de conteúdo: layout de seção,
+   marcador numerado, linha de conteúdo (texto + foto), foto de abertura
+   e grade de registros complementares.
+   ========================================================================== */
+
+/* ---------- Layout de seção ---------- */
+.section {
+  padding: var(--space-6) 0;
+}
+
+.section--tight {
+  padding: var(--space-5) 0;
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--space-5);
+}
+
+.section-head h2 {
+  font-size: clamp(1.7rem, 3.6vw, 2.4rem);
+  margin-top: var(--space-2);
+}
+
+.section-head p {
+  margin-top: var(--space-2);
+  color: var(--surface-text-muted);
+  font-size: 1.05rem;
+  max-width: 60ch;
+}
+
+/* ---------- Divisor ---------- */
+.divider {
+  height: 1px;
+  background: var(--surface-border);
+  border: none;
+}
+
+/* ---------- Foto de abertura ---------- */
+.opener-photo {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--surface-border);
+}
+
+.opener-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.opener-photo figcaption {
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--surface-text-muted);
+  border-top: 1px solid var(--surface-border);
+}
+
+/* ---------- Marcador numerado de bloco ---------- */
+.block-marker {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.block-marker-number {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--surface-accent);
+  line-height: 1;
+}
+
+.block-marker-line {
+  flex: 1;
+  height: 1px;
+  background: var(--surface-border);
+}
+
+/* ---------- Linha de conteúdo: texto + foto ---------- */
+.content-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.content-row:last-child {
+  border-bottom: none;
+}
+
+.content-row-text h3 {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  margin-bottom: var(--space-2);
+}
+
+.content-row-text p {
+  color: var(--surface-text-muted);
+  font-size: 1rem;
+  max-width: 46ch;
+}
+
+.content-row--reverse .content-row-text {
+  order: 2;
+}
+
+.content-row--reverse .content-row-photo {
+  order: 1;
+}
+
+.content-row-photo {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--surface-border);
+}
+
+.content-row-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* ---------- Bloco de texto (sem foto) ---------- */
+.block-text {
+  padding: var(--space-3) 0 var(--space-5);
+  max-width: 60ch;
+}
+
+.block-text h3 {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  margin-bottom: var(--space-2);
+}
+
+.block-text p {
+  color: var(--surface-text-muted);
+  font-size: 1rem;
+}
+
+/* ---------- Grade de registros complementares ---------- */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.photo-grid-item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--surface-border);
+}
+
+.photo-grid-item img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* ---------- Pílulas / tags factuais ---------- */
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--surface-border);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--surface-text-muted);
+}
+
+.pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--surface-accent);
+  flex-shrink: 0;
+}
+
+/* ---------- Nota de encerramento de página ---------- */
+.closing-note p {
+  max-width: 60ch;
+  color: var(--surface-text-muted);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-3);
+}
+
+.page-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.page-nav-links a {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--surface-text);
+  border-bottom: 1px solid var(--surface-border);
+  padding-bottom: 2px;
+  transition: border-color var(--transition-base), color var(--transition-base);
+}
+
+.page-nav-links a:hover {
+  border-color: var(--surface-accent);
+  color: var(--surface-accent);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 820px) {
+  .content-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .content-row--reverse .content-row-text,
+  .content-row--reverse .content-row-photo {
+    order: initial;
+  }
+
+  .content-row .content-row-photo {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

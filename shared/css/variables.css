@@ -1,36 +1,43 @@
 /* ==========================================================================
    Design tokens do site Futuro Programado
-   Cores, tipografia, espaçamento e outros valores reutilizados em todas
-   as páginas. Alterações aqui refletem no site inteiro.
+   Paleta verde-escuro + branco, tipografia, espaçamento e outros valores
+   reutilizados em todas as páginas. Alterações aqui refletem no site inteiro.
    ========================================================================== */
 
 :root {
-  /* Cores base (tema escuro) */
-  --color-bg: #05080d;
-  --color-bg-soft: #0a0f17;
-  --color-surface: #101826;
-  --color-surface-alt: #141d2e;
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-strong: rgba(255, 255, 255, 0.16);
-  --color-text: #eef2f7;
-  --color-text-muted: #98a4b3;
-  --color-text-faint: #5c6878;
+  /* Verde-escuro — usado no hero, rodapé e blocos de destaque */
+  --color-bg: #0e1a13;
+  --color-bg-soft: #14231a;
+  --color-surface: #1a2b20;
+  --color-surface-alt: #20362a;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-border-strong: rgba(255, 255, 255, 0.22);
+  --color-text: #f5f7f3;
+  --color-text-muted: #a9bcae;
+  --color-text-faint: #6d8277;
 
-  /* Cor de cada frente do projeto */
-  --color-game: #b969ff;      /* gamificação */
-  --color-game-soft: rgba(185, 105, 255, 0.14);
-  --color-garden: #34d399;    /* horta irrigada */
-  --color-garden-soft: rgba(52, 211, 153, 0.14);
-  --color-water: #22d3ee;     /* irrigação / água, complementa a horta */
-  --color-water-soft: rgba(34, 211, 238, 0.14);
-  --color-code: #4da6ff;      /* ensino de programação */
-  --color-code-soft: rgba(77, 166, 255, 0.14);
+  /* Branco — usado no corpo do conteúdo e no cabeçalho */
+  --color-paper: #f7f6f1;
+  --color-paper-alt: #eeece3;
+  --color-paper-border: rgba(20, 32, 26, 0.14);
+  --color-ink: #14201a;
+  --color-ink-muted: #4b5a50;
+  --color-ink-faint: #7c887f;
 
-  /* Gradiente de marca, combina as três frentes */
-  --gradient-brand: linear-gradient(120deg, var(--color-game) 0%, var(--color-water) 50%, var(--color-code) 100%);
+  /* Verde de destaque — um só tom, variantes claro/escuro por contraste */
+  --color-accent-on-dark: #8fd6a4;
+  --color-accent-on-paper: #2c6b43;
+
+  /* Tokens de superfície: redefinidos dentro de .surface-dark */
+  --surface-bg: var(--color-paper);
+  --surface-text: var(--color-ink);
+  --surface-text-muted: var(--color-ink-muted);
+  --surface-text-faint: var(--color-ink-faint);
+  --surface-border: var(--color-paper-border);
+  --surface-accent: var(--color-accent-on-paper);
 
   /* Tipografia */
-  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", "Georgia", serif;
   --font-body: "Inter", "Segoe UI", sans-serif;
   --font-mono: "Space Mono", "Courier New", monospace;
 
@@ -45,16 +52,25 @@
 
   /* Layout */
   --container-max: 1180px;
-  --radius-sm: 10px;
-  --radius-md: 18px;
-  --radius-lg: 30px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
   --radius-pill: 999px;
 
   /* Efeitos */
-  --shadow-soft: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
-  --shadow-glow-game: 0 0 45px -10px rgba(185, 105, 255, 0.55);
-  --shadow-glow-garden: 0 0 45px -10px rgba(52, 211, 153, 0.55);
-  --shadow-glow-code: 0 0 45px -10px rgba(77, 166, 255, 0.55);
+  --shadow-soft: 0 20px 50px -25px rgba(0, 0, 0, 0.45);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-base: 0.35s var(--ease-out);
+  --transition-base: 0.3s var(--ease-out);
+}
+
+/* Superfície escura: hero, blocos de encerramento, rodapé */
+.surface-dark {
+  --surface-bg: var(--color-bg);
+  --surface-text: var(--color-text);
+  --surface-text-muted: var(--color-text-muted);
+  --surface-text-faint: var(--color-text-faint);
+  --surface-border: var(--color-border);
+  --surface-accent: var(--color-accent-on-dark);
+  background: var(--surface-bg);
+  color: var(--surface-text);
 }

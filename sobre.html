@@ -4,16 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sobre — Futuro Programado</title>
-  <meta name="description" content="Conheça a história e a missão do projeto de extensão universitária Futuro Programado." />
+  <meta name="description" content="Conheça a equipe do Futuro Programado e a escola onde o projeto atua." />
   <link rel="icon" href="shared/img/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="shared/css/variables.css" />
   <link rel="stylesheet" href="shared/css/base.css" />
   <link rel="stylesheet" href="shared/css/header-footer.css" />
+  <link rel="stylesheet" href="shared/css/components.css" />
   <link rel="stylesheet" href="css/pages.css" />
 </head>
 <body>
@@ -22,24 +23,59 @@
   <div data-include-header></div>
 
   <main id="conteudo">
-    <section class="page-hero page-hero--about">
+    <section class="page-hero surface-dark">
       <div class="container">
         <p class="eyebrow">o projeto</p>
         <h1>Sobre o Futuro Programado</h1>
         <p class="page-hero-lead">
-          Extensão universitária pensada para durar: tecnologia, sustentabilidade e
-          diversão levadas para escolas públicas.
+          Conheça a equipe por trás do projeto e a escola onde ele acontece.
         </p>
-        <span class="page-placeholder-note">conteúdo definitivo em construção</span>
       </div>
     </section>
 
-    <section class="page-body">
+    <section class="section">
       <div class="container">
-        <p>
-          Este é um texto placeholder. O conteúdo real sobre a origem do projeto, equipe
-          envolvida e parceiros será adicionado aqui em breve.
-        </p>
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">01</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row" data-reveal>
+          <div class="content-row-text">
+            <h3>Nossa equipe</h3>
+            <p>A equipe do Futuro Programado é formada por estudantes de Engenharia de Computação, Engenharia Mecatrônica, dentre outros cursos, que buscam unir suas habilidades em prol da comunidade.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/sobre/equipe.jpg" alt="Equipe do Futuro Programado" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="block-marker" data-reveal>
+          <span class="block-marker-number">02</span>
+          <span class="block-marker-line"></span>
+        </div>
+
+        <div class="content-row content-row--reverse" data-reveal>
+          <div class="content-row-text">
+            <h3>Local de atuação</h3>
+            <p>As atividades acontecem no Centro Educacional Fundamental 801 (CEF 801), atendendo turmas do 4º ao 7º ano.</p>
+          </div>
+          <figure class="content-row-photo">
+            <img src="img/sobre/local-atuacao-cef-801.jpg" alt="Placa de identificação do Centro Educacional Fundamental 801" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section surface-dark">
+      <div class="container">
+        <div class="closing-note">
+          <p>Sobre é uma das páginas do Futuro Programado.</p>
+          <div class="page-nav-links">
+            <a href="index.html#frentes">Conheça as frentes →</a>
+            <a href="index.html">Início →</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>

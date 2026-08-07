@@ -14,12 +14,14 @@ sobre.html                  sobre o projeto
 
 css/                        estilos específicos de cada página
 js/                         scripts específicos de cada página
+img/                        fotos usadas em cada página (uma pasta por frente)
 
 shared/
   css/
     variables.css           paleta de cores, tipografia, espaçamento
     base.css                reset e estilos base
     header-footer.css       estilos do cabeçalho e rodapé
+    components.css          seção, marcador numerado, linha de conteúdo, fotos
   js/
     site.js                 injeta header/footer e comportamentos comuns
   partials/
@@ -49,11 +51,9 @@ npx serve
 
 Depois é só acessar `http://localhost:5500` (ou a porta indicada).
 
-## Convenção de cores
+## Paleta
 
-Cada frente do projeto tem uma cor de identidade, definida em
-`shared/css/variables.css`:
-
-- Gamificação → roxo (`--color-game`)
-- Horta Irrigada → verde (`--color-garden`)
-- Ensino de Programação → azul (`--color-code`)
+Verde-escuro e branco, definidos em `shared/css/variables.css`. As seções
+alternam entre as duas superfícies usando a classe `.surface-dark` (hero,
+nota de encerramento e rodapé) — o restante do conteúdo usa o branco como
+padrão.
